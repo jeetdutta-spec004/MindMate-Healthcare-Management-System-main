@@ -146,13 +146,10 @@ RAZORPAY_KEY_SECRET=your_secret
 ---
 
 ## Author:
-Arpan Dey<br>
+Jeet Dutta<br>
 Final Year CSE Student | Python Developer<br>
-Mobile - +91 8710042392<br>
-E-mail - adey011003@gmail.com<br>
-Portfolio - https://portfolio-arpan-snowy.vercel.app<br>
-Linkedin - https://www.linkedin.com/in/arpan-dey-25748526a<br>
-Github - https://github.com/Arpan-Dey0305
+Mobile - +91 6289816497<br>
+E-mail - 2004jeetdutta@gmail.com<br>
 
 ---
 ## Show Your Support:
